@@ -83,5 +83,4 @@ agents=2; knowledge-added=1; prompts=0; automations-previewed=1; runs=0; app-fil
 
 - [Skill-specific official documentation](references/official-docs.md)
 - [Hosted MCP server](https://www.taskade.com/docs/mcp)
-- [Agent skill file](https://www.taskade.com/SKILL.md)
 - [Webhooks guide](https://www.taskade.com/docs/guides/webhooks)
